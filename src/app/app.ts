@@ -7,5 +7,5 @@ import { Component, signal } from '@angular/core';
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('my-ng-app');
+  protected readonly title = signal('This is Angular Component Deployment Testing');
 }
